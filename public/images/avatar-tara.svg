@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Avatar Tara Handayani">
+  <rect width="120" height="120" rx="60" fill="#ffedd5"/>
+  <path d="M22 108c6-22 22-34 38-34s32 12 38 34" fill="#c2410c"/>
+  <path d="M41 44c2-17 36-17 38 0v22c-6 3-32 3-38 0V44Z" fill="#7c2d12"/>
+  <circle cx="60" cy="50" r="13.5" fill="#f3cda8"/>
+  <circle cx="55" cy="49" r="1.5" fill="#431407"/>
+  <circle cx="65" cy="49" r="1.5" fill="#431407"/>
+  <path d="M55 56c3 2.5 7 2.5 10 0" stroke="#7c2d12" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+</svg>

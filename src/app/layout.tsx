@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { getCurrentLocale, getCurrentDictionary } from "@/lib/i18n-server";
 import { generatePageSeo, generateOrganizationJsonLd } from "@/lib/seo";
 import { ThemeProvider } from "./providers";
+import { SiteShell } from "./_components/site-shell";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -37,8 +38,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#09090b" },
+    { media: "(prefers-color-scheme: light)", color: "#faf9fc" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e0b14" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -60,7 +61,6 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-        {/* JSON-LD Structured Data — Organization */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -75,7 +75,7 @@ export default async function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <SiteShell>{children}</SiteShell>
         </ThemeProvider>
       </body>
     </html>
