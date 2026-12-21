@@ -37,7 +37,7 @@
       "name": "Sinta Larasati",
       "role": "Founder Klub Keramik",
       "city": "Surabaya",
-      "avatar": "/images/avatar-sinta.svg",
+      "avatar": "/images/avatar-sinta.webp",
       "tier": "pro_yearly",
       "quote": "Satu diskusi soal alur onboarding di sini langsung membantu saya mempertahankan anggota kelas bulanan tanpa perlu perang diskon."
     },
@@ -46,7 +46,7 @@
       "name": "Dimas Wijaya",
       "role": "Kreator Newsletter",
       "city": "Jakarta",
-      "avatar": "/images/avatar-dimas.svg",
+      "avatar": "/images/avatar-dimas.webp",
       "tier": "pro_monthly",
       "quote": "Arsip template dan ringkasan diskusi mingguannya menghemat banyak waktu produksi sekaligus membuka peluang kolaborasi baru."
     },
@@ -55,7 +55,7 @@
       "name": "Bima Mahendra",
       "role": "Video Producer",
       "city": "Denpasar",
-      "avatar": "/images/avatar-bima.svg",
+      "avatar": "/images/avatar-bima.webp",
       "tier": "pro_monthly",
       "quote": "Suasananya jauh lebih tenang dibanding grup chat biasa. Setiap pertanyaan tentang produk atau harga selalu dijawab dengan pengalaman nyata."
     }

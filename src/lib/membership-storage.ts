@@ -104,7 +104,7 @@ export function loginCustomMember(payload: {
     role: payload.role.trim() || "Anggota Komunitas",
     city: payload.city.trim() || "Indonesia",
     bio: "Anggota baru LingkarKarya Club yang aktif berdiskusi dan bertukar pengalaman praktis.",
-    avatar: "/images/avatar-nadia.svg",
+    avatar: "/images/avatar-nadia.webp",
     validUntil: computeValidUntilDate(tier),
     savedContentIds: [],
   };

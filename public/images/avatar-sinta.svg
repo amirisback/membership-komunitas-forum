@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Avatar Sinta Larasati">
-  <rect width="120" height="120" rx="60" fill="#fce7f3"/>
-  <path d="M22 108c6-22 22-34 38-34s32 12 38 34" fill="#7c3aed"/>
-  <path d="M36 52c0-18 11-30 24-30s24 12 24 30v24c-8 4-40 4-48 0V52Z" fill="#4c1d95"/>
-  <circle cx="60" cy="51" r="13.5" fill="#f7d8bf"/>
-  <circle cx="55" cy="49" r="1.5" fill="#1c1528"/>
-  <circle cx="65" cy="49" r="1.5" fill="#1c1528"/>
-  <path d="M55 56c3 2.8 7 2.8 10 0" stroke="#9a3412" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-</svg>

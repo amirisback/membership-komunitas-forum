@@ -88,7 +88,7 @@ export default function HomePage() {
           <div className="space-y-4 lg:col-span-5">
             <div className="overflow-hidden rounded-2xl border border-border bg-background shadow-sm">
               <Image
-                src="/images/hero-clubhouse.svg"
+                src="/images/hero-clubhouse.webp"
                 alt="Ilustrasi ruang diskusi dan perpustakaan LingkarKarya Club"
                 width={640}
                 height={480}

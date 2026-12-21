@@ -139,7 +139,7 @@ export function createGuestSession(): AuthSession {
     role: "Belum masuk akun",
     city: "Indonesia",
     bio: "Masuk dengan akun demo untuk menguji akses konten eksklusif dan fitur diskusi forum.",
-    avatar: "/images/avatar-guest.svg",
+    avatar: "/images/avatar-guest.webp",
     validUntil: null,
     savedContentIds: [],
   };
